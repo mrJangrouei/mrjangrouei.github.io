@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Mohammad Reza Jangrouei — Computational & Theoretical Chemist</title>
+<title>Mohammad Reza Jangrouei — Computational &amp; Theoretical Chemist</title>
 <meta name="description" content="Postdoctoral researcher in electronic-structure theory and Hamiltonian downfolding for fault-tolerant quantum chemistry, University of Toronto." />
 <meta name="author" content="Mohammad Reza Jangrouei" />
 <meta name="robots" content="index, follow" />
@@ -13,8 +13,7 @@
 <meta property="og:site_name" content="Mohammad Reza Jangrouei" />
 <meta property="og:title" content="Mohammad Reza Jangrouei — Computational &amp; Theoretical Chemist" />
 <meta property="og:description" content="Postdoctoral researcher in electronic-structure theory and Hamiltonian downfolding for fault-tolerant quantum chemistry, University of Toronto." />
-<meta property="profile:first_name" content="Mohammad Reza" />
-<meta property="profile:last_name" content="Jangrouei" />
+<meta property="og:image" content="https://mrjangrouei.github.io/img/mohammad-reza-jangrouei.jpg" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Mohammad Reza Jangrouei — Computational &amp; Theoretical Chemist" />
 <meta name="twitter:description" content="Postdoctoral researcher in electronic-structure theory and Hamiltonian downfolding for fault-tolerant quantum chemistry, University of Toronto." />
@@ -25,6 +24,7 @@
   "name": "Mohammad Reza Jangrouei",
   "alternateName": ["Reza Jangrouei", "M. R. Jangrouei"],
   "url": "https://mrjangrouei.github.io/",
+  "image": "https://mrjangrouei.github.io/img/mohammad-reza-jangrouei.jpg",
   "jobTitle": "Postdoctoral Researcher",
   "affiliation": {
     "@type": "CollegeOrUniversity",
@@ -46,7 +46,9 @@
     "https://orcid.org/0000-0002-9079-2691",
     "https://github.com/mrJangrouei",
     "https://www.linkedin.com/in/mohammad-reza-jangrouei-04754223a/",
-    "https://scholar.google.com/citations?user=QHspNTAAAAAJ"
+    "https://scholar.google.com/citations?user=QHspNTAAAAAJ",
+    "https://www.youtube.com/channel/UCOjri5XHiv5bKplgH_KzFsQ",
+    "https://www.researchgate.net/profile/Mohammad-Reza-Jangrouei-2"
   ]
 }
 </script>
@@ -56,32 +58,32 @@
 <style>
   :root {
     --bg: #ffffff;
-    --bg-alt: #f1ede4;
+    --bg-alt: #eef5f4;
     --surface: #ffffff;
-    --text: #1c1a17;
-    --text-soft: #4a463f;
-    --muted: #7d776c;
-    --line: #e2dcd0;
-    --accent: #2f4858;
-    --accent-2: #b5651d;
-    --accent-soft: #e8eef1;
-    --band: #2f4858;
+    --text: #14161a;
+    --text-soft: #3c4448;
+    --muted: #6b777b;
+    --line: #d7e4e2;
+    --accent: #0b5d63;
+    --accent-2: #d0643f;
+    --accent-soft: #e3f0ef;
+    --band: #0b5d63;
     --band-text: #ffffff;
-    --band-soft: #d6e1e7;
-    --band-muted: #a9bcc7;
+    --band-soft: #d3ecea;
+    --band-muted: #9fcfcb;
   }
   html[data-theme="dark"] {
-    --bg: #14171a;
-    --bg-alt: #1a1e22;
-    --surface: #1d2226;
+    --bg: #0d1416;
+    --bg-alt: #121c1f;
+    --surface: #152225;
     --text: #ece9e3;
     --text-soft: #c4c0b8;
     --muted: #8f8a82;
-    --line: #2c3237;
-    --accent: #8fb3c9;
-    --accent-2: #e3a062;
-    --accent-soft: #232b31;
-    --band: #1f313c;
+    --line: #24363a;
+    --accent: #7cc7c4;
+    --accent-2: #ef8f6d;
+    --accent-soft: #17302f;
+    --band: #0a3a3e;
     --band-text: #ffffff;
     --band-soft: #c9d6de;
     --band-muted: #8fa6b3;
@@ -153,6 +155,7 @@
   /* ABOUT + PROFILE CARD */
   .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
   .profile-card { background: var(--bg-alt); padding: 28px 26px; border: 1px solid var(--line); }
+  .photo { display: block; width: 100%; max-width: 240px; aspect-ratio: 620 / 760; object-fit: cover; margin-bottom: 20px; }
   .monogram {
     width: 110px; height: 110px; background: var(--band); color: #fff; display: grid; place-items: center;
     font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 34px; letter-spacing: .02em; margin-bottom: 20px;
@@ -230,14 +233,15 @@
   .footer-name { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; color: #fff; font-size: 16px; }
 
   /* reveal */
-  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-  .reveal.in { opacity: 1; transform: none; }
+  /* (no reveal animation on the multi-page site) */
+  .reveal-unused { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal-unused.in { opacity: 1; transform: none; }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 1240px) {
     .nav-links { gap: 14px; }
     .nav-links a { font-size: 12px; letter-spacing: .06em; }
   }
-  @media (max-width: 1020px) {
+  @media (max-width: 1100px) {
     .menu-toggle { display: block; }
     .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; align-items: flex-start;
       background: var(--band); padding: 8px 28px 20px; gap: 0; border-top: 1px solid rgba(255,255,255,.12); }
@@ -255,55 +259,112 @@
     .brand-name { font-size: 19px; }
     .brand-sub { font-size: 9.5px; }
   }
+
+  /* MULTI-PAGE */
+  .page-band { background: var(--band); color: #fff; padding: 52px 0 56px; border-top: 1px solid rgba(255,255,255,.08); }
+  .page-band h1 { font-size: clamp(2rem, 4.4vw, 2.8rem); font-weight: 700; line-height: 1.1; color: #fff; }
+  .band-lead { color: var(--band-soft); font-size: 18.5px; max-width: 760px; margin-top: 12px; }
+  .crumb { font-size: 13px; color: var(--band-muted); margin-bottom: 10px; }
+  .crumb a { color: var(--band-soft); }
+  .crumb a:hover { color: #fff; }
+  .nav-links a.active { color: #fff; border-bottom-color: var(--accent-2); }
+  .areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; margin-top: 4px; }
+  a.area { display: block; border-left: 3px solid var(--accent); padding: 2px 0 2px 16px; color: inherit; }
+  a.area h3 { font-size: 1.12rem; color: var(--accent); line-height: 1.3; margin-bottom: 4px; }
+  a.area p { font-size: 15px; color: var(--text-soft); }
+  a.area:hover h3 { color: var(--accent-2); }
+  .about-grid .label { margin-top: 48px; }
+  .more { display: inline-block; margin-top: 18px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  footer a { color: var(--band-soft); }
+  footer a:hover { color: #fff; }
+  @media (max-width: 1020px) { .areas { grid-template-columns: 1fr; } }
+  .eyebrow a { color: var(--band-soft); }
+  .eyebrow a:hover { color: #fff; }
+  .earlier-head { padding-bottom: 0; }
+  .earlier-head + .project { padding-top: 32px; }
+
+  /* RESEARCH + SOFTWARE PAGES */
+  .project { padding: 64px 0; }
+  .project-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .project-grid.flip .project-text { order: 2; }
+  .project h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--accent); line-height: 1.15; margin: 6px 0 14px; }
+  .project h2.small-h { font-size: 1.6rem; }
+  .project .tag { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); }
+  .project h3.sub { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
+  .project-text p { font-size: 16.5px; color: var(--text-soft); }
+  .project .metric { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .project-fig { margin: 0; background: var(--surface); border: 1px solid var(--line); padding: 18px 18px 14px; }
+  .fig-svg { width: 100%; height: auto; display: block; }
+  .fig-svg .ft { font: 600 15px 'Source Sans 3', system-ui, sans-serif; }
+  .fig-svg .fs { font: 400 12.5px 'Source Sans 3', system-ui, sans-serif; fill: var(--muted); }
+  .project-fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+  ul.plain { list-style: none; }
+  ul.plain li { padding: 6px 0 6px 18px; position: relative; font-size: 16px; color: var(--text-soft); }
+  ul.plain li::before { content: ''; position: absolute; left: 0; top: 15px; width: 7px; height: 7px; background: var(--accent-2); }
+  ul.plain b { color: var(--text); }
+  pre.code { background: var(--band); color: #fff; padding: 12px 16px; font: 14px 'JetBrains Mono', monospace; overflow-x: auto; margin-top: 4px; }
+  .note { font-size: 14px !important; color: var(--muted) !important; margin-top: 8px; }
+  @media (max-width: 1020px) {
+    .project-grid { grid-template-columns: 1fr; gap: 28px; }
+    .project-grid.flip .project-text { order: 0; }
+  }
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#top">
+    <a class="brand" href="index.html">
       <span class="brand-name">M. R. Jangrouei</span>
       <span class="brand-sub">Computational &amp; Theoretical Chemistry</span>
     </a>
     <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
     <nav class="nav-links" id="navlinks" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Tools &amp; Recognition</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="active" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="software.html">Software</a>
+      <a href="publications.html">Publications</a>
+      <a href="experience.html">Experience</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="tools.html">Tools &amp; Recognition</a>
+      <a href="contact.html">Contact</a>
       <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">&#9680;</button>
     </nav>
   </div>
 </header>
 
-<section class="hero" id="top">
+<section class="hero">
   <div class="wrap">
-    <div class="eyebrow">University of Toronto &middot; Izmaylov Group</div>
+    <div class="eyebrow">University of Toronto &middot; <a href="https://izmaylov.chem.utoronto.ca/" target="_blank" rel="noopener">Izmaylov Group</a></div>
     <h1>Mohammad Reza Jangrouei</h1>
     <p class="hero-lead">I build <em>electronic-structure methods</em> and Hamiltonian downfolding techniques that make <em>fault-tolerant quantum chemistry</em> tractable — from the molecular Hamiltonian to qubitised resource estimation.</p>
     <div class="hero-cta">
-      <a class="btn btn-light" href="#publications">View Publications</a>
-      <a class="btn btn-outline" href="#contact">Get in Touch</a>
-      <a class="btn btn-outline" href="https://orcid.org/0000-0002-9079-2691" target="_blank" rel="noopener">ORCID &#8599;</a>
+      <a class="btn btn-light" href="publications.html">View publications</a>
+      <a class="btn btn-outline" href="contact.html">Get in touch</a>
     </div>
   </div>
 </section>
 
 <main>
-
-<section id="about">
+<section>
   <div class="wrap about-grid">
     <div>
       <h2 class="sec-title">About</h2>
       <p class="lead">I'm a computational and theoretical chemist developing electronic-structure methods at the interface with <strong>quantum-computing workflows</strong> for catalysis and energy materials. My current postdoctoral work with Prof. Artur F. Izmaylov centres on <strong>closed-form unitary downfolding</strong> — and the end-to-end pipeline that carries a molecular Hamiltonian through downfolding and BLISS to qubitised resource estimation.</p>
       <p class="lead">During my PhD with Prof. Katarzyna Pernal I introduced the <strong>correlon quasiparticle</strong> and generalized-exciton frameworks for electron correlation, and developed the <strong>reVV10</strong> dispersion correction for open-shell and multireference systems. I'm a co-author on two Zapata-led benchmarking studies for fault-tolerant quantum chemistry, where I contributed the classical reference calculations the quantum algorithms are scored against.</p>
-      <a class="btn btn-solid" href="#research">Read more about my research</a>
+      <a class="btn btn-solid" href="research.html">Read more about my research</a>
+
+      <div class="label">Research areas</div>
+      <div class="areas">
+      <a class="area" href="research.html"><h3>Closed-Form Unitary Downfolding</h3><p>Compact second-quantised Hamiltonians targeted at fault-tolerant quantum simulation.</p></a>
+      <a class="area" href="research.html"><h3>QB Ground-State Energy Benchmark</h3><p>Ran the CCSD reference calculations and developed an error indicator for the classical baselines against which quantum ground-state-energy algorithms in the benchmark are scored.</p></a>
+      <a class="area" href="research.html"><h3>Correlon Quasiparticle &amp; Generalized Excitons</h3><p>A unified description of electron correlation in ground and excited states via the correlon quasiparticle, plus a generalized-exciton framework treating particle/hole charge as a continuous excitation order.</p></a>
+      <a class="area" href="research.html"><h3>reVV10 Dispersion Correction</h3><p>A reparameterised non-local correlation functional adapted for high-spin open-shell dimers and complete-active-space wavefunctions.</p></a>
+      </div>
     </div>
     <aside class="profile-card">
-      <div class="monogram" aria-hidden="true">MRJ</div>
+      <img class="photo" src="img/mohammad-reza-jangrouei.jpg" alt="Mohammad Reza Jangrouei" width="620" height="760" />
       <h3>Mohammad Reza Jangrouei</h3>
       <div class="role">Postdoctoral Fellow, Computational &amp; Theoretical Chemistry</div>
       <ul class="profile-links">
@@ -311,9 +372,12 @@
         <li><a href="https://scholar.google.com/citations?user=QHspNTAAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
         <li><a href="https://www.linkedin.com/in/mohammad-reza-jangrouei-04754223a/" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://github.com/mrJangrouei" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.researchgate.net/profile/Mohammad-Reza-Jangrouei-2" target="_blank" rel="noopener">ResearchGate</a></li>
+        <li><a href="https://www.youtube.com/channel/UCOjri5XHiv5bKplgH_KzFsQ" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://izmaylov.chem.utoronto.ca/" target="_blank" rel="noopener">Izmaylov Group</a></li>
       </ul>
       <dl class="profile-facts">
-        <dt>Group</dt><dd>Izmaylov Group, Department of Chemistry</dd>
+        <dt>Group</dt><dd><a href="https://izmaylov.chem.utoronto.ca/" target="_blank" rel="noopener">Izmaylov Group</a>, Department of Chemistry</dd>
         <dt>Institution</dt><dd>University of Toronto</dd>
         <dt>Location</dt><dd>Toronto, Canada</dd>
         <dt>Email</dt><dd class="mono"><a href="mailto:mr.jangrouei@utoronto.ca">mr.jangrouei@utoronto.ca</a></dd>
@@ -322,65 +386,10 @@
   </div>
 </section>
 
-<section id="research" class="alt">
+<section class="alt">
   <div class="wrap">
-    <h2 class="sec-title ruled">Research</h2>
-    <div class="label">Research areas</div>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">Method development · 2025</span>
-        <h3>Closed-Form Unitary Downfolding</h3>
-        <p>Compact second-quantised Hamiltonians targeted at fault-tolerant quantum simulation. A parameter-free downfolding-error estimator built from MP2/CISD/CCSD differences, implemented as a Python pipeline on OpenFermion with pybind11 C++ kernels.</p>
-        <div class="metric">
-          <span class="chip">~100× LCU ℓ₁-norm ↓</span>
-          <span class="chip">&gt;10× energy error ↓</span>
-          <span class="chip">MAE 4.55 mHa</span>
-          <span class="chip">R² = 0.998</span>
-        </div>
-      </div>
-      <div class="card">
-        <span class="tag">Benchmarking · arXiv:2508.10873</span>
-        <h3>QB Ground-State Energy Benchmark</h3>
-        <p>Ran the CCSD reference calculations and developed an error indicator for the classical baselines against which quantum ground-state-energy algorithms in the benchmark are scored.</p>
-        <div class="metric"><span class="chip">CCSD references</span><span class="chip">Error indicator</span></div>
-      </div>
-      <div class="card">
-        <span class="tag">Quasiparticle theory · PRA 2020/2021</span>
-        <h3>Correlon Quasiparticle &amp; Generalized Excitons</h3>
-        <p>A unified description of electron correlation in ground and excited states via the correlon quasiparticle, plus a generalized-exciton framework treating particle/hole charge as a continuous excitation order.</p>
-        <div class="metric"><span class="chip">2× first-author PRA</span><span class="chip">Book chapter</span></div>
-      </div>
-      <div class="card">
-        <span class="tag">Functional development · JCTC 2022</span>
-        <h3>reVV10 Dispersion Correction</h3>
-        <p>A reparameterised non-local correlation functional adapted for high-spin open-shell dimers and complete-active-space wavefunctions. Implemented in Q-Chem (C++) and Gammcor (Fortran).</p>
-        <div class="metric"><span class="chip">Q-Chem / C++</span><span class="chip">Gammcor / Fortran</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="publications">
-  <div class="wrap">
-    <h2 class="sec-title ruled">Selected Publications</h2>
-    <div class="filters" id="pubFilters">
-      <button class="filter active" data-f="all">All</button>
-      <button class="filter" data-f="quantum">Quantum computing</button>
-      <button class="filter" data-f="correlation">Electron correlation</button>
-      <button class="filter" data-f="firstprinciples">First-principles</button>
-    </div>
-    <div id="pubList">
-
-      <div class="pub" data-cat="quantum">
-        <div class="pub-year">2025</div>
-        <div class="pub-body">
-          <div class="pub-title">Closed-Form Unitary Downfolding for Resource-Efficient Fermionic Hamiltonian Simulation on Quantum Computers</div>
-          <div class="pub-authors"><b>M. R. Jangrouei*</b>, A. F. Izmaylov</div>
-          <div class="pub-venue">Manuscript in preparation</div>
-          <div class="pub-links"><span class="pub-badge">First author</span><span class="pub-badge">In prep</span></div>
-        </div>
-      </div>
-
+    <h2 class="sec-title ruled">Selected recent publications</h2>
+    <div class="publist">
       <div class="pub" data-cat="quantum">
         <div class="pub-year">2025</div>
         <div class="pub-body">
@@ -410,245 +419,34 @@
           <div class="pub-links"><a href="https://doi.org/10.1016/bs.aiq.2023.03.001" target="_blank" rel="noopener">DOI ↗</a></div>
         </div>
       </div>
-
-      <div class="pub" data-cat="correlation">
-        <div class="pub-year">2022</div>
-        <div class="pub-body">
-          <div class="pub-title">Dispersion Interactions in Exciton-Localized States: Theory and Applications to π–π* and n–π* Excited States</div>
-          <div class="pub-authors"><b>M. R. Jangrouei*</b>, A. Krzemińska, M. Hapka, E. Pastorczak, K. Pernal</div>
-          <div class="pub-venue">Journal of Chemical Theory and Computation 18, 3497–3511</div>
-          <div class="pub-links"><span class="pub-badge">First author</span><a href="https://doi.org/10.1021/acs.jctc.2c00138" target="_blank" rel="noopener">DOI ↗</a></div>
-        </div>
-      </div>
-
-      <div class="pub" data-cat="correlation">
-        <div class="pub-year">2021</div>
-        <div class="pub-body">
-          <div class="pub-title">On-top description of the effect of excitation on electron correlation with quasiparticles</div>
-          <div class="pub-authors"><b>M. R. Jangrouei*</b>, K. Pernal, O. V. Gritsenko</div>
-          <div class="pub-venue">Physical Review A 104, 022804</div>
-          <div class="pub-links"><span class="pub-badge">First author</span><a href="https://doi.org/10.1103/PhysRevA.104.022804" target="_blank" rel="noopener">DOI ↗</a></div>
-        </div>
-      </div>
-
-      <div class="pub" data-cat="correlation">
-        <div class="pub-year">2020</div>
-        <div class="pub-body">
-          <div class="pub-title">Universal on-top description of electron correlation in the ground and excited many-electron states with correlon quasiparticles</div>
-          <div class="pub-authors"><b>M. R. Jangrouei*</b>, K. Pernal, O. V. Gritsenko</div>
-          <div class="pub-venue">Physical Review A 102, 052829</div>
-          <div class="pub-links"><span class="pub-badge">First author</span><a href="https://doi.org/10.1103/PhysRevA.102.052829" target="_blank" rel="noopener">DOI ↗</a></div>
-        </div>
-      </div>
-
-      <div class="pub" data-cat="firstprinciples">
-        <div class="pub-year">2018</div>
-        <div class="pub-body">
-          <div class="pub-title">First-principles insights into ultrashort laser spectroscopy of molecular nitrogen</div>
-          <div class="pub-authors"><b>M. R. Jangrouei*</b>, S. J. Hashemifar</div>
-          <div class="pub-venue">Journal of Electron Spectroscopy and Related Phenomena 225, 36–41</div>
-          <div class="pub-links"><span class="pub-badge">First author</span><a href="https://doi.org/10.1016/j.elspec.2018.03.003" target="_blank" rel="noopener">DOI ↗</a></div>
-        </div>
-      </div>
-
-      <div class="pub" data-cat="firstprinciples">
-        <div class="pub-year">2016</div>
-        <div class="pub-body">
-          <div class="pub-title">Stable isomers and electronic, vibrational, and optical properties of WS₂ nano-clusters: a first-principles study</div>
-          <div class="pub-authors">R. Hafizi, S. J. Hashemifar, M. Alaei, <b>M. R. Jangrouei</b>, H. Akbarzadeh</div>
-          <div class="pub-venue">Journal of Chemical Physics 145, 214301</div>
-          <div class="pub-links"><a href="https://doi.org/10.1063/1.4968205" target="_blank" rel="noopener">DOI ↗</a></div>
-        </div>
-      </div>
-
     </div>
+    <a class="more" href="publications.html">All publications &rarr;</a>
   </div>
 </section>
-
-<section id="experience" class="alt">
-  <div class="wrap">
-    <h2 class="sec-title ruled">Experience &amp; Education</h2>
-    <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-when">Mar 2024 – Feb 2026 · Toronto, Canada</div>
-        <div class="tl-role">Postdoctoral Fellow</div>
-        <div class="tl-place">Department of Chemistry, <b>University of Toronto</b> — Prof. Artur F. Izmaylov</div>
-        <div class="tl-detail">Developing closed-form unitary downfolding methods for compact quantum-simulation Hamiltonians; extending the group's end-to-end downfolding → BLISS → resource-estimation workflow (Qualtran / pyLIQTR on the Trillium HPC environment) and providing classical reference data for two Zapata-led studies.</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-when">Sep 2018 – Dec 2023 · Lodz, Poland</div>
-        <div class="tl-role">PhD in Physics</div>
-        <div class="tl-place"><b>Lodz University of Technology</b> — Prof. Katarzyna Pernal</div>
-        <div class="tl-detail">Developed the correlon-quasiparticle and generalized-exciton frameworks (two single-first-author Physical Review A papers; book chapter) and the reVV10 dispersion-corrected functional and its CAS-adapted variant for open-shell and multireference systems.</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-when">Summer 2019 · Pleasanton, CA, USA</div>
-        <div class="tl-role">Research Intern</div>
-        <div class="tl-place"><b>Q-Chem, Inc.</b></div>
-        <div class="tl-detail">Contributed to the implementation of the VV10 non-local correlation functional in Q-Chem (C++).</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-when">Sep 2012 – Feb 2015 · Isfahan, Iran</div>
-        <div class="tl-role">MSc in Condensed Matter Physics</div>
-        <div class="tl-place"><b>Isfahan University of Technology</b></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="wrap">
-    <h2 class="sec-title ruled">Tools &amp; Recognition</h2>
-    <div class="grid2 tools-grid">
-      <div class="panel">
-        <div class="skill-group">
-          <h4>Languages</h4>
-          <div class="skill-tags"><span>Python</span><span>C++ (pybind11)</span><span>Fortran</span></div>
-        </div>
-        <div class="skill-group">
-          <h4>Scientific Stack</h4>
-          <div class="skill-tags"><span>NumPy</span><span>SciPy</span><span>OpenFermion</span><span>PySCF</span></div>
-        </div>
-        <div class="skill-group">
-          <h4>Quantum Chemistry Codes</h4>
-          <div class="skill-tags"><span>PySCF</span><span>Q-Chem</span><span>Molpro</span><span>Psi4</span><span>Dalton</span></div>
-        </div>
-        <div class="skill-group">
-          <h4>Materials / DFT</h4>
-          <div class="skill-tags"><span>Octopus</span><span>FHI-aims</span><span>Quantum Espresso</span></div>
-        </div>
-        <div class="skill-group">
-          <h4>Quantum Resource Estimation</h4>
-          <div class="skill-tags"><span>Qualtran</span><span>pyLIQTR</span><span>BLISS</span></div>
-        </div>
-        <div class="skill-group">
-          <h4>HPC &amp; Tooling</h4>
-          <div class="skill-tags"><span>Linux</span><span>SLURM</span><span>Git</span><span>LaTeX</span><span>CMake</span></div>
-        </div>
-      </div>
-      <div class="panel">
-        <div class="skill-group">
-          <h4>Awards &amp; Scholarships</h4>
-          <ul class="fact-list">
-            <li><span class="ic">★</span> Best PhD Student, Interdisciplinary Doctoral School, Lodz University of Technology — awarded four times (2019–2023)</li>
-            <li><span class="ic">★</span> Integrated Program of Lodz University of Technology</li>
-            <li><span class="ic">★</span> PROM Project — International Scholarship Exchange</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4>Selected Talk</h4>
-          <ul class="fact-list">
-            <li><span class="ic">◇</span> Contributed speaker, Psi-k Conference — EPFL, Lausanne (Aug 2022): "Correlon quasiparticles: A pathway to describe electron correlations"</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4>AI-Augmented Workflows</h4>
-          <ul class="fact-list">
-            <li><span class="ic">◇</span> Pairs AI coding tools with method-development scripts, pipeline orchestration, and C++ kernel optimisation across the group's research stack — achieving multi-fold speedups over a pure-Python baseline.</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="teaching" class="alt">
-  <div class="wrap">
-    <h2 class="sec-title ruled">Teaching &amp; Mentoring</h2>
-    <p class="lead" style="margin-bottom:34px;">15+ course and lab assignments across 5 institutions (2012–present), alongside ongoing co-supervision of undergraduate and PhD research projects.</p>
-    <div class="timeline">
-      <div class="tl-item">
-        <div class="tl-when">2024 – 2026 · Toronto, Canada</div>
-        <div class="tl-role">Co-supervisor, UG &amp; PhD research projects</div>
-        <div class="tl-place"><b>University of Toronto</b> — Izmaylov group</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-when">2018 – 2024 · Lodz, Poland</div>
-        <div class="tl-role">Lecturer &amp; Lab Instructor</div>
-        <div class="tl-place"><b>Lodz University of Technology</b></div>
-        <div class="tl-detail">MSc-level: Electronic Structure Modelling. BSc-level: Properties of Matter; Data Analysis; Thermodynamics; Modern Physics.</div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-when">2012 – 2018 · Iran</div>
-        <div class="tl-role">Lecturer &amp; Lab Instructor (earlier appointments)</div>
-        <div class="tl-place">University of Qom, Shahab Danesh University, Payame Noor University &amp; Isfahan University of Technology</div>
-        <div class="tl-detail">Basic Physics I/II, General Physics, and Agriculture Physics.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="contact-band">
-  <div class="wrap">
-    <div class="eyebrow">Contact</div>
-    <h2>Let's talk science.</h2>
-    <p>Open to collaborations in electronic-structure theory, quantum-computing workflows for chemistry, and method development. The fastest way to reach me is by email.</p>
-    <div class="hero-cta">
-      <a class="btn btn-light" href="mailto:mr.jangrouei@utoronto.ca">mr.jangrouei@utoronto.ca</a>
-      <a class="btn btn-outline" href="https://orcid.org/0000-0002-9079-2691" target="_blank" rel="noopener">ORCID &#8599;</a>
-      <a class="btn btn-outline" href="https://github.com/mrJangrouei" target="_blank" rel="noopener">GitHub &#8599;</a>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer>
   <div class="wrap footer-inner">
     <div><span class="footer-name">Mohammad Reza Jangrouei</span><br>Postdoctoral Fellow, University of Toronto</div>
+    <div class="footer-links"><a href="https://orcid.org/0000-0002-9079-2691" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=QHspNTAAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/mohammad-reza-jangrouei-04754223a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/mrJangrouei" target="_blank" rel="noopener">GitHub</a><a href="https://www.researchgate.net/profile/Mohammad-Reza-Jangrouei-2" target="_blank" rel="noopener">ResearchGate</a><a href="https://www.youtube.com/channel/UCOjri5XHiv5bKplgH_KzFsQ" target="_blank" rel="noopener">YouTube</a><a href="https://izmaylov.chem.utoronto.ca/" target="_blank" rel="noopener">Izmaylov Group</a></div>
     <div>&copy; <span id="yr"></span> Mohammad Reza Jangrouei</div>
   </div>
 </footer>
 
 <script>
-  // Theme
+{
   const root = document.documentElement;
-  const btn = document.getElementById('themeBtn');
+  let saved = null;
+  try { saved = localStorage.getItem('mrj-theme'); } catch (e) {}
   const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  let theme = prefersDark ? 'dark' : 'light';
-  root.setAttribute('data-theme', theme);
-  btn.addEventListener('click', () => {
-    theme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    root.setAttribute('data-theme', theme);
+  root.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', t);
+    try { localStorage.setItem('mrj-theme', t); } catch (e) {}
   });
-
   document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // Publication filters
-  const filters = document.querySelectorAll('.filter');
-  const pubs = document.querySelectorAll('#pubList .pub');
-  filters.forEach(f => f.addEventListener('click', () => {
-    filters.forEach(x => x.classList.remove('active'));
-    f.classList.add('active');
-    const cat = f.dataset.f;
-    pubs.forEach(p => {
-      const show = cat === 'all' || p.dataset.cat === cat;
-      p.style.display = show ? 'flex' : 'none';
-    });
-  }));
-
-  // Close mobile menu on link click
-  document.querySelectorAll('#navlinks a').forEach(a =>
-    a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
-
-  // Reveal on scroll
-  const reveals = document.querySelectorAll('main section:not(.contact-band), .card, .pub, .tl-item');
-  reveals.forEach(el => el.classList.add('reveal'));
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.08 });
-  reveals.forEach(el => io.observe(el));
-
-  // Highlight the menu item for the section in view
-  const navAs = [...document.querySelectorAll('#navlinks a')];
-  const spy = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        navAs.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
-      }
-    });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+}
 </script>
 
 </body>

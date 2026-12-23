@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Software — Mohammad Reza Jangrouei</title>
+<meta name="description" content="QuFold, a Python package by Mohammad Reza Jangrouei for closed-form unitary Hamiltonian downfolding and projective quantum eigensolvers." />
+<meta name="author" content="Mohammad Reza Jangrouei" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://mrjangrouei.github.io/software.html" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://mrjangrouei.github.io/software.html" />
+<meta property="og:site_name" content="Mohammad Reza Jangrouei" />
+<meta property="og:title" content="Software — Mohammad Reza Jangrouei" />
+<meta property="og:description" content="QuFold, a Python package by Mohammad Reza Jangrouei for closed-form unitary Hamiltonian downfolding and projective quantum eigensolvers." />
+<meta property="og:image" content="https://mrjangrouei.github.io/img/mohammad-reza-jangrouei.jpg" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Software — Mohammad Reza Jangrouei" />
+<meta name="twitter:description" content="QuFold, a Python package by Mohammad Reza Jangrouei for closed-form unitary Hamiltonian downfolding and projective quantum eigensolvers." />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohammad Reza Jangrouei",
+  "alternateName": ["Reza Jangrouei", "M. R. Jangrouei"],
+  "url": "https://mrjangrouei.github.io/",
+  "image": "https://mrjangrouei.github.io/img/mohammad-reza-jangrouei.jpg",
+  "jobTitle": "Postdoctoral Researcher",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Toronto",
+    "url": "https://www.utoronto.ca/"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Lodz University of Technology"
+  },
+  "knowsAbout": [
+    "Electronic-structure theory",
+    "Quantum chemistry",
+    "Quantum computing",
+    "Hamiltonian downfolding",
+    "Fault-tolerant resource estimation"
+  ],
+  "sameAs": [
+    "https://orcid.org/0000-0002-9079-2691",
+    "https://github.com/mrJangrouei",
+    "https://www.linkedin.com/in/mohammad-reza-jangrouei-04754223a/",
+    "https://scholar.google.com/citations?user=QHspNTAAAAAJ",
+    "https://www.youtube.com/channel/UCOjri5XHiv5bKplgH_KzFsQ",
+    "https://www.researchgate.net/profile/Mohammad-Reza-Jangrouei-2"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #eef5f4;
+    --surface: #ffffff;
+    --text: #14161a;
+    --text-soft: #3c4448;
+    --muted: #6b777b;
+    --line: #d7e4e2;
+    --accent: #0b5d63;
+    --accent-2: #d0643f;
+    --accent-soft: #e3f0ef;
+    --band: #0b5d63;
+    --band-text: #ffffff;
+    --band-soft: #d3ecea;
+    --band-muted: #9fcfcb;
+  }
+  html[data-theme="dark"] {
+    --bg: #0d1416;
+    --bg-alt: #121c1f;
+    --surface: #152225;
+    --text: #ece9e3;
+    --text-soft: #c4c0b8;
+    --muted: #8f8a82;
+    --line: #24363a;
+    --accent: #7cc7c4;
+    --accent-2: #ef8f6d;
+    --accent-soft: #17302f;
+    --band: #0a3a3e;
+    --band-text: #ffffff;
+    --band-soft: #c9d6de;
+    --band-muted: #8fa6b3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    background: var(--bg); color: var(--text-soft);
+    font-family: 'Source Sans 3', system-ui, sans-serif;
+    font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-2); }
+  h1, h2, h3, .serif { font-family: 'Source Serif 4', Georgia, serif; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+
+  /* TOP BAR */
+  .topbar { position: sticky; top: 0; z-index: 100; background: var(--band); }
+  .topbar-inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 20px; }
+  .brand { display: flex; flex-direction: column; line-height: 1.2; color: var(--band-text); flex-shrink: 0; }
+  .brand:hover { color: var(--band-text); }
+  .brand-name { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 21px; }
+  .brand-sub { white-space: nowrap; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-muted); margin-top: 3px; }
+  .nav-links { display: flex; align-items: center; gap: 20px; }
+  .nav-links a {
+    color: var(--band-soft); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+    padding: 24px 0 21px; border-bottom: 3px solid transparent;
+  }
+  .nav-links a:hover, .nav-links a.active { color: #fff; border-bottom-color: var(--accent-2); }
+  .theme-btn {
+    background: none; border: 1px solid rgba(255,255,255,.35); color: var(--band-soft);
+    width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 15px; display: grid; place-items: center;
+  }
+  .theme-btn:hover { color: #fff; border-color: var(--accent-2); }
+  .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 24px; cursor: pointer; }
+
+  /* HERO BAND */
+  .hero { background: var(--band); color: var(--band-text); padding: 72px 0 80px; border-top: 1px solid rgba(255,255,255,.08); }
+  .eyebrow { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--band-muted); margin-bottom: 14px; }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.3rem); font-weight: 700; line-height: 1.08; letter-spacing: -.015em; color: #fff; }
+  .hero-lead { font-size: 19px; line-height: 1.6; color: var(--band-soft); max-width: 760px; margin-top: 18px; }
+  .hero-lead em { color: #fff; font-style: italic; }
+  .hero-cta { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* BUTTONS (square, uppercase) */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700;
+    letter-spacing: .08em; text-transform: uppercase; padding: 13px 22px; border-radius: 2px;
+    border: 1px solid transparent; transition: background .2s, color .2s, border-color .2s;
+  }
+  .btn-light { background: #fff; color: var(--band); }
+  .btn-light:hover { background: var(--accent-2); color: #fff; }
+  .btn-outline { border-color: rgba(255,255,255,.45); color: #fff; }
+  .btn-outline:hover { border-color: var(--accent-2); color: #fff; background: rgba(255,255,255,.06); }
+  .btn-solid { background: var(--band); color: #fff; margin-top: 26px; }
+  .btn-solid:hover { background: var(--accent-2); color: #fff; }
+
+  /* SECTIONS */
+  section { padding: 72px 0; }
+  section.alt { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sec-title { font-size: clamp(1.7rem, 3.4vw, 2rem); font-weight: 600; color: var(--accent); letter-spacing: -.01em; margin-bottom: 22px; }
+  .sec-title.ruled { padding-bottom: 14px; border-bottom: 2px solid var(--accent); margin-bottom: 34px; }
+  .label { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .lead { font-size: 18.5px; line-height: 1.75; color: var(--text-soft); max-width: 760px; }
+  .lead + .lead { margin-top: 18px; font-size: 17px; color: var(--muted); }
+  .lead strong { color: var(--text); font-weight: 600; }
+
+  /* ABOUT + PROFILE CARD */
+  .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; align-items: start; }
+  .profile-card { background: var(--bg-alt); padding: 28px 26px; border: 1px solid var(--line); }
+  .photo { display: block; width: 100%; max-width: 240px; aspect-ratio: 620 / 760; object-fit: cover; margin-bottom: 20px; }
+  .monogram {
+    width: 110px; height: 110px; background: var(--band); color: #fff; display: grid; place-items: center;
+    font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 34px; letter-spacing: .02em; margin-bottom: 20px;
+  }
+  .profile-card h3 { font-size: 22px; color: var(--accent); line-height: 1.25; }
+  .profile-card .role { font-size: 15px; color: var(--muted); margin-top: 4px; }
+  .profile-links { list-style: none; margin: 18px 0 20px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+  .profile-links li { padding: 3px 0; font-size: 15.5px; }
+  .profile-facts dt { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-top: 14px; }
+  .profile-facts dd { font-size: 15px; color: var(--text-soft); margin-top: 2px; word-break: break-word; }
+  .profile-facts dd.mono { font-size: 13.5px; }
+
+  /* RESEARCH AREAS (left-rule items) */
+  .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 40px; }
+  .card { border-left: 3px solid var(--accent); padding: 2px 0 2px 20px; }
+  .card h3 { font-size: 1.25rem; font-weight: 600; color: var(--accent); margin: 4px 0 8px; line-height: 1.3; }
+  .card .tag { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); }
+  .card p { font-size: 15.5px; color: var(--text-soft); }
+  .card .metric { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-family: 'JetBrains Mono', monospace; font-size: 12px; padding: 3px 9px; background: var(--surface); border: 1px solid var(--line); color: var(--accent); }
+
+  /* PUBLICATIONS */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+  .filter {
+    font-family: inherit; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+    padding: 8px 14px; border-radius: 2px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--text-soft);
+  }
+  .filter:hover { border-color: var(--accent-2); color: var(--accent-2); }
+  .filter.active { background: var(--band); color: #fff; border-color: var(--band); }
+  .pub { display: flex; gap: 22px; padding: 16px 0; }
+  .pub-year { font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent-2); flex-shrink: 0; width: 46px; padding-top: 2px; }
+  .pub-body { flex: 1; max-width: 860px; }
+  .pub-title { font-size: 17.5px; font-weight: 700; line-height: 1.4; color: var(--accent); }
+  .pub-authors { font-size: 15px; color: var(--muted); margin-top: 5px; }
+  .pub-authors b { color: var(--text); font-weight: 700; }
+  .pub-venue { font-size: 15px; color: var(--muted); font-style: italic; margin-top: 2px; }
+  .pub-links { margin-top: 8px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .pub-links a { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  .pub-links a:hover { color: var(--accent-2); }
+  .pub-badge { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); border: 1px solid var(--accent-2); padding: 1px 7px; }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 28px; max-width: 860px; }
+  .timeline::before { content: ''; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  .tl-item { position: relative; padding-bottom: 32px; }
+  .tl-item:last-child { padding-bottom: 0; }
+  .tl-item::before { content: ''; position: absolute; left: -28px; top: 7px; width: 12px; height: 12px; background: var(--accent); }
+  .tl-when { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .tl-role { font-family: 'Source Serif 4', Georgia, serif; font-size: 1.25rem; font-weight: 600; color: var(--accent); margin-top: 2px; }
+  .tl-place { font-size: 15.5px; color: var(--text-soft); margin-top: 2px; }
+  .tl-place b { color: var(--text); font-weight: 600; }
+  .tl-detail { font-size: 15.5px; color: var(--muted); margin-top: 8px; }
+
+  /* TOOLS & RECOGNITION (white cards) */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .panel { background: var(--surface); border: 1px solid var(--line); padding: 28px 26px; }
+  #skills { background: var(--bg-alt); border-bottom: 1px solid var(--line); }
+  #skills + .alt { border-top: none; }
+  .skill-group { margin-bottom: 22px; }
+  .skill-group:last-child { margin-bottom: 0; }
+  .skill-group h4 { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill-tags span { font-size: 14px; padding: 4px 11px; border: 1px solid var(--line); color: var(--text-soft); background: var(--bg); }
+  .fact-list { list-style: none; }
+  .fact-list li { padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; gap: 12px; font-size: 15.5px; color: var(--text-soft); }
+  .fact-list li:last-child { border-bottom: none; }
+  .fact-list .ic { color: var(--accent-2); flex-shrink: 0; font-weight: 700; }
+
+  /* CONTACT BAND + FOOTER */
+  .contact-band { background: var(--band); color: var(--band-text); }
+  .contact-band h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); color: #fff; font-weight: 700; }
+  .contact-band p { color: var(--band-soft); max-width: 640px; margin-top: 12px; font-size: 18px; }
+  footer { background: var(--band); color: var(--band-muted); font-size: 14px; padding: 28px 0 36px; border-top: 1px solid rgba(255,255,255,.12); }
+  .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .footer-name { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; color: #fff; font-size: 16px; }
+
+  /* reveal */
+  /* (no reveal animation on the multi-page site) */
+  .reveal-unused { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal-unused.in { opacity: 1; transform: none; }
+
+  @media (max-width: 1240px) {
+    .nav-links { gap: 14px; }
+    .nav-links a { font-size: 12px; letter-spacing: .06em; }
+  }
+  @media (max-width: 1100px) {
+    .menu-toggle { display: block; }
+    .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; align-items: flex-start;
+      background: var(--band); padding: 8px 28px 20px; gap: 0; border-top: 1px solid rgba(255,255,255,.12); }
+    .nav-links.open { display: flex; }
+    .nav-links a { padding: 12px 0; font-size: 13px; width: 100%; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .theme-btn { margin-top: 14px; }
+    .about-grid, .cards, .grid2 { grid-template-columns: 1fr; }
+    .about-grid { gap: 40px; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .hero { padding: 52px 0 60px; }
+    section { padding: 56px 0; }
+    .pub { flex-direction: column; gap: 4px; }
+    .brand-name { font-size: 19px; }
+    .brand-sub { font-size: 9.5px; }
+  }
+
+  /* MULTI-PAGE */
+  .page-band { background: var(--band); color: #fff; padding: 52px 0 56px; border-top: 1px solid rgba(255,255,255,.08); }
+  .page-band h1 { font-size: clamp(2rem, 4.4vw, 2.8rem); font-weight: 700; line-height: 1.1; color: #fff; }
+  .band-lead { color: var(--band-soft); font-size: 18.5px; max-width: 760px; margin-top: 12px; }
+  .crumb { font-size: 13px; color: var(--band-muted); margin-bottom: 10px; }
+  .crumb a { color: var(--band-soft); }
+  .crumb a:hover { color: #fff; }
+  .nav-links a.active { color: #fff; border-bottom-color: var(--accent-2); }
+  .areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; margin-top: 4px; }
+  a.area { display: block; border-left: 3px solid var(--accent); padding: 2px 0 2px 16px; color: inherit; }
+  a.area h3 { font-size: 1.12rem; color: var(--accent); line-height: 1.3; margin-bottom: 4px; }
+  a.area p { font-size: 15px; color: var(--text-soft); }
+  a.area:hover h3 { color: var(--accent-2); }
+  .about-grid .label { margin-top: 48px; }
+  .more { display: inline-block; margin-top: 18px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  footer a { color: var(--band-soft); }
+  footer a:hover { color: #fff; }
+  @media (max-width: 1020px) { .areas { grid-template-columns: 1fr; } }
+  .eyebrow a { color: var(--band-soft); }
+  .eyebrow a:hover { color: #fff; }
+  .earlier-head { padding-bottom: 0; }
+  .earlier-head + .project { padding-top: 32px; }
+
+  /* RESEARCH + SOFTWARE PAGES */
+  .project { padding: 64px 0; }
+  .project-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .project-grid.flip .project-text { order: 2; }
+  .project h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--accent); line-height: 1.15; margin: 6px 0 14px; }
+  .project h2.small-h { font-size: 1.6rem; }
+  .project .tag { font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-2); }
+  .project h3.sub { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px; }
+  .project-text p { font-size: 16.5px; color: var(--text-soft); }
+  .project .metric { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .project-fig { margin: 0; background: var(--surface); border: 1px solid var(--line); padding: 18px 18px 14px; }
+  .fig-svg { width: 100%; height: auto; display: block; }
+  .fig-svg .ft { font: 600 15px 'Source Sans 3', system-ui, sans-serif; }
+  .fig-svg .fs { font: 400 12.5px 'Source Sans 3', system-ui, sans-serif; fill: var(--muted); }
+  .project-fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+  ul.plain { list-style: none; }
+  ul.plain li { padding: 6px 0 6px 18px; position: relative; font-size: 16px; color: var(--text-soft); }
+  ul.plain li::before { content: ''; position: absolute; left: 0; top: 15px; width: 7px; height: 7px; background: var(--accent-2); }
+  ul.plain b { color: var(--text); }
+  pre.code { background: var(--band); color: #fff; padding: 12px 16px; font: 14px 'JetBrains Mono', monospace; overflow-x: auto; margin-top: 4px; }
+  .note { font-size: 14px !important; color: var(--muted) !important; margin-top: 8px; }
+  @media (max-width: 1020px) {
+    .project-grid { grid-template-columns: 1fr; gap: 28px; }
+    .project-grid.flip .project-text { order: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">M. R. Jangrouei</span>
+      <span class="brand-sub">Computational &amp; Theoretical Chemistry</span>
+    </a>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">&#9776;</button>
+    <nav class="nav-links" id="navlinks" aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="software.html" class="active" aria-current="page">Software</a>
+      <a href="publications.html">Publications</a>
+      <a href="experience.html">Experience</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="tools.html">Tools &amp; Recognition</a>
+      <a href="contact.html">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">&#9680;</button>
+    </nav>
+  </div>
+</header>
+
+<section class="page-band">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / Software</div>
+    <h1>Software</h1>
+    <p class="band-lead">Research software I develop and release.</p>
+  </div>
+</section>
+<main>
+<section class="project">
+  <div class="wrap project-grid">
+    <div class="project-text">
+      <div class="tag">Python package · MIT licence · alpha</div>
+      <h2>QuFold</h2>
+      <p>QuFold builds compact, accurate effective Hamiltonians for a small active space from a full electronic-structure problem. The expensive part of a quantum simulation, such as qubitised phase estimation, full configuration interaction or a projective eigensolver, can then run on the small, strongly correlated active space instead of the full set of orbitals.</p>
+      <h3 class="sub">How it works</h3>
+      <p>A full quantum-chemistry Hamiltonian acts on a huge space of electron configurations, far too large for quantum hardware. Unitary downfolding rotates the Hamiltonian with a unitary similarity transformation and then keeps only a small active space. Because the transformation is unitary, the energies are preserved, and the effect of the discarded orbitals is folded into the one- and two-body terms that remain.</p>
+      <pre class="code"><code>H&#772; = e<sup>&minus;&sigma;</sup> H e<sup>&sigma;</sup>      H<sub>eff</sub> = P<sub>A</sub> H&#772; P<sub>A</sub></code></pre>
+      <h3 class="sub">What it does</h3>
+      <ul class="plain">
+        <li><b>Closed-form unitary (CFU) downfolding</b>, its flagship method: a sequence of exact single-generator unitary rotations of the Hamiltonian, so every step stays unitary.</li>
+        <li><b>Other methods:</b> unitary coupled-cluster (UCC) and projective UCC downfolding, non-unitary CCSD downfolding, and a projective quantum eigensolver (PQE).</li>
+        <li><b>Simple to run:</b> you write one Q-Chem-style input file and run one command.</li>
+        <li><b>Three back ends:</b> a reference implementation on OpenFermion, a fast C++ kernel, and a GPU kernel.</li>
+      </ul>
+      <h3 class="sub">Who it is for</h3>
+      <p>Researchers in quantum chemistry and quantum computing who want smaller Hamiltonians for fault-tolerant simulation and resource estimation.</p>
+      <h3 class="sub">Get it</h3>
+      <pre class="code"><code>pip install qufold</code></pre>
+      <p class="note">Requires Python 3.10 or newer. QuFold is research software under active development.</p>
+      <a class="btn btn-solid" href="https://pypi.org/project/qufold/" target="_blank" rel="noopener">QuFold on PyPI &#8599;</a>
+    </div>
+    <figure class="project-fig">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Pipeline: full Hamiltonian, CFU downfolding to an active space, BLISS, resource estimate" class="fig-svg"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent-2)"/></marker></defs><rect x="10" y="40" width="150" height="150" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/><text x="85" y="64" text-anchor="middle" class="ft" fill="var(--accent)">All orbitals</text><circle cx="38" cy="88" r="5" fill="var(--accent)"/><circle cx="38" cy="107" r="5" fill="var(--accent)"/><circle cx="38" cy="126" r="5" fill="var(--accent)"/><circle cx="38" cy="145" r="5" fill="var(--accent)"/><circle cx="38" cy="164" r="5" fill="var(--accent)"/><circle cx="57" cy="88" r="5" fill="var(--accent)"/><circle cx="57" cy="107" r="5" fill="var(--accent)"/><circle cx="57" cy="126" r="5" fill="var(--accent)"/><circle cx="57" cy="145" r="5" fill="var(--accent)"/><circle cx="57" cy="164" r="5" fill="var(--accent)"/><circle cx="76" cy="88" r="5" fill="var(--accent)"/><circle cx="76" cy="107" r="5" fill="var(--accent)"/><circle cx="76" cy="126" r="5" fill="var(--accent)"/><circle cx="76" cy="145" r="5" fill="var(--accent)"/><circle cx="76" cy="164" r="5" fill="var(--accent)"/><circle cx="95" cy="88" r="5" fill="var(--accent)"/><circle cx="95" cy="107" r="5" fill="var(--accent)"/><circle cx="95" cy="126" r="5" fill="var(--accent)"/><circle cx="95" cy="145" r="5" fill="var(--accent)"/><circle cx="95" cy="164" r="5" fill="var(--accent)"/><circle cx="114" cy="88" r="5" fill="var(--accent)"/><circle cx="114" cy="107" r="5" fill="var(--accent)"/><circle cx="114" cy="126" r="5" fill="var(--accent)"/><circle cx="114" cy="145" r="5" fill="var(--accent)"/><circle cx="114" cy="164" r="5" fill="var(--accent)"/><circle cx="133" cy="88" r="5" fill="var(--accent)"/><circle cx="133" cy="107" r="5" fill="var(--accent)"/><circle cx="133" cy="126" r="5" fill="var(--accent)"/><circle cx="133" cy="145" r="5" fill="var(--accent)"/><circle cx="133" cy="164" r="5" fill="var(--accent)"/><text x="85" y="215" text-anchor="middle" class="fs">full molecular Hamiltonian</text><line x1="168" y1="115" x2="238" y2="115" stroke="var(--accent-2)" stroke-width="2" marker-end="url(#ah)"/><text x="203.0" y="107" text-anchor="middle" class="fs">CFU</text><text x="203" y="140" text-anchor="middle" class="fs">exact unitary</text><text x="203" y="156" text-anchor="middle" class="fs">rotations</text><rect x="246" y="70" width="110" height="90" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/><text x="301" y="93" text-anchor="middle" class="ft" fill="var(--accent)">Active space</text><circle cx="276" cy="116" r="7" fill="var(--accent-2)"/><circle cx="276" cy="141" r="7" fill="var(--accent-2)"/><circle cx="301" cy="116" r="7" fill="var(--accent-2)"/><circle cx="301" cy="141" r="7" fill="var(--accent-2)"/><circle cx="326" cy="116" r="7" fill="var(--accent-2)"/><circle cx="326" cy="141" r="7" fill="var(--accent-2)"/><text x="301" y="185" text-anchor="middle" class="fs">compact effective</text><text x="301" y="201" text-anchor="middle" class="fs">Hamiltonian</text><line x1="364" y1="115" x2="420" y2="115" stroke="var(--accent-2)" stroke-width="2" marker-end="url(#ah)"/><text x="392.0" y="107" text-anchor="middle" class="fs">BLISS</text><text x="392" y="140" text-anchor="middle" class="fs">lower ℓ₁ norm</text><rect x="428" y="70" width="122" height="90" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/><text x="489.0" y="108.0" text-anchor="middle" class="ft" fill="var(--accent)">Resource</text><text x="489.0" y="127.0" text-anchor="middle" class="fs">estimate</text><text x="489" y="185" text-anchor="middle" class="fs">qubitised quantum</text><text x="489" y="201" text-anchor="middle" class="fs">phase estimation</text><text x="280" y="270" text-anchor="middle" class="fs">Smaller, cheaper Hamiltonian in, cheaper fault-tolerant simulation out</text></svg>
+      <figcaption>Where QuFold sits in the workflow: from the full Hamiltonian to a compact active-space Hamiltonian ready for resource estimation.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec-title">More packages</h2>
+    <p class="lead">More research software will be listed here as it is released.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div><span class="footer-name">Mohammad Reza Jangrouei</span><br>Postdoctoral Fellow, University of Toronto</div>
+    <div class="footer-links"><a href="https://orcid.org/0000-0002-9079-2691" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=QHspNTAAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/mohammad-reza-jangrouei-04754223a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/mrJangrouei" target="_blank" rel="noopener">GitHub</a><a href="https://www.researchgate.net/profile/Mohammad-Reza-Jangrouei-2" target="_blank" rel="noopener">ResearchGate</a><a href="https://www.youtube.com/channel/UCOjri5XHiv5bKplgH_KzFsQ" target="_blank" rel="noopener">YouTube</a><a href="https://izmaylov.chem.utoronto.ca/" target="_blank" rel="noopener">Izmaylov Group</a></div>
+    <div>&copy; <span id="yr"></span> Mohammad Reza Jangrouei</div>
+  </div>
+</footer>
+
+<script>
+{
+  const root = document.documentElement;
+  let saved = null;
+  try { saved = localStorage.getItem('mrj-theme'); } catch (e) {}
+  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  root.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', t);
+    try { localStorage.setItem('mrj-theme', t); } catch (e) {}
+  });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+
+</body>
+</html>
