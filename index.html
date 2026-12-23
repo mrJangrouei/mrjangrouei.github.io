@@ -102,13 +102,13 @@
   /* TOP BAR */
   .topbar { position: sticky; top: 0; z-index: 100; background: var(--band); }
   .topbar-inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 20px; }
-  .brand { display: flex; flex-direction: column; line-height: 1.2; color: var(--band-text); }
+  .brand { display: flex; flex-direction: column; line-height: 1.2; color: var(--band-text); flex-shrink: 0; }
   .brand:hover { color: var(--band-text); }
   .brand-name { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 21px; }
-  .brand-sub { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-muted); margin-top: 3px; }
-  .nav-links { display: flex; align-items: center; gap: 22px; }
+  .brand-sub { white-space: nowrap; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--band-muted); margin-top: 3px; }
+  .nav-links { display: flex; align-items: center; gap: 20px; }
   .nav-links a {
-    color: var(--band-soft); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--band-soft); font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
     padding: 24px 0 21px; border-bottom: 3px solid transparent;
   }
   .nav-links a:hover, .nav-links a.active { color: #fff; border-bottom-color: var(--accent-2); }
@@ -233,11 +233,11 @@
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
   .reveal.in { opacity: 1; transform: none; }
 
-  @media (max-width: 960px) {
-    .nav-links { gap: 16px; }
+  @media (max-width: 1180px) {
+    .nav-links { gap: 14px; }
     .nav-links a { font-size: 12px; letter-spacing: .06em; }
   }
-  @media (max-width: 860px) {
+  @media (max-width: 1020px) {
     .menu-toggle { display: block; }
     .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; align-items: flex-start;
       background: var(--band); padding: 8px 28px 20px; gap: 0; border-top: 1px solid rgba(255,255,255,.12); }
